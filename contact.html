@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact - Faculté des Sciences</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="contact">
+    <header>
+        <h1>Faculté des Sciences</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="licence.html">Licence en Informatique</a></li>
+                <li><a href="modules.html">Modules Enseignés</a></li>
+                <li><a href="multimedia.html">Contenu Multimédia</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section>
+        <h2>Contact</h2>
+
+        <form action="contact.html" method="post">
+            <label for="nom">Nom</label>
+            <input type="text" id="nom" name="nom" placeholder="Votre nom complet" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="exemple@domaine.fr" required>
+
+            <label for="sujet">Sujet</label>
+            <select id="sujet" name="sujet">
+                <option value="info">Demande d'information</option>
+                <option value="probleme">Problème technique</option>
+                <option value="autres">Autres</option>
+            </select>
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Écrivez votre message ici..." required></textarea>
+
+            <div class="actions">
+                <button type="submit">Envoyer</button>
+                <button type="reset">Annuler</button>
+            </div>
+        </form>
+
+        <p><a href="index.html">Retour à l'accueil</a></p>
+    </section>
+
+    <footer>
+        &copy; 2026 - Faculté des Sciences
+    </footer>
+</body>
+</html>
